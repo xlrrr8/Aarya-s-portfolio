@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aaryan Ningdhalli - AI/ML Developer & Full Stack Engineer Portfolio">
+    <meta name="keywords" content="Aaryan Ningdhalli, AI, ML, Developer, Portfolio, Full Stack">
+    <title>Aaryan Ningdhalli | AI/ML Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="morphing-icon" id="morphingIcon">
+                <i class="fab fa-python"></i>
+                <i class="fas fa-desktop"></i>
+                <i class="fas fa-chess-knight"></i>
+                <span class="morphing-text">Welcome</span>
+            </div>
+            <div class="preloader-traits">
+                <span class="trait">CODE</span>
+                <span class="trait">CHESS</span>
+                <span class="trait">HUSTLE</span>
+            </div>
+            <div class="preloader-line"></div>
+        </div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <canvas id="dotCanvas"></canvas>
+        <div class="gradient-sphere sphere-1"></div>
+        <div class="gradient-sphere sphere-2"></div>
+        <div class="gradient-sphere sphere-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="navbar-logo-morph">
+                    <i class="fab fa-python"></i>
+                    <i class="fas fa-chess-knight"></i>
+                    <i class="fas fa-desktop"></i>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#interests" class="nav-link">Interests</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#interests" class="mobile-link">Interests</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title">
+                <span class="greeting">Hi, I'm</span>
+                <span class="name">Aaryan Ningdhalli</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor">|</span>
+            </p>
+            <p class="hero-description">
+                Motivated and curious professional with a strong foundation in mathematics and coding.
+                Passionate about AI/ML and building innovative solutions that make a difference.
+            </p>
+            <div class="currently-working">
+                <span class="working-label">
+                    Currently Working On
+                </span>
+                <div class="working-items">
+                    <span class="working-item">
+                        UI/UX Designing
+                    </span>
+                    <span class="working-item">
+                        Designing an App
+                    </span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary btn-lg">
+                    <span>View My Work</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-glass btn-lg">
+                    <span>Get In Touch</span>
+                </a>
+                <a href="resume.pdf" class="btn btn-resume btn-lg" download>
+                    <i class="fas fa-download"></i>
+                    <span>Resume</span>
+                </a>
+            </div>
+        </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get to know me</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-visual">
+                    <div class="about-image">
+                        <img src="profile.jpg" alt="Aaryan Ningdhalli Profile">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a <span class="highlight">Computer Science student</span> specializing in
+                        <span class="highlight">Artificial Intelligence & Machine Learning</span> at
+                        AVN Institute of Engineering & Technology, Hyderabad.
+                    </p>
+                    <p>
+                        Known for excellent communication skills and a talent for connecting with people
+                        to foster a collaborative environment. I'm eager to apply my analytical problem-solving
+                        abilities and passion for learning to challenging roles in tech.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me playing chess, designing posters, reading books,
+                        or playing football. I believe in continuous learning and pushing boundaries.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Teams Led</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1</span>
+                            <span class="stat-label">Hackathon</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section class="interests-section section" id="interests">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Beyond Coding</span>
+                <h2 class="section-title">My Interests</h2>
+            </div>
+            <div class="interests-grid large">
+                <div class="interest-item"
+                    data-details="Creating modern, responsive, and user-centric web experiences with a focus on clean aesthetics.">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Web Designing</span>
+                </div>
+                <div class="interest-item"
+                    data-details="Strategy enthusiast. I enjoy analyzing classic games and exploring the intersection of AI and Chess.">
+                    <i class="fas fa-chess"></i>
+                    <span>Chess</span>
+                </div>
+                <div class="interest-item"
+                    data-details="Visual storyteller. I love creating impactful digital art and creative layouts for events and projects.">
+                    <i class="fas fa-palette"></i>
+                    <span>Poster Design</span>
+                </div>
+                <div class="interest-item"
+                    data-details="Avid reader and collector. I explore diverse genres, from tech philosophy to classic world literature.">
+                    <i class="fas fa-book"></i>
+                    <span>Literature</span>
+                </div>
+                <div class="interest-item"
+                    data-details="Creative expressionist. I combine sketching with storytelling to bring abstract ideas to life.">
+                    <i class="fas fa-pen-fancy"></i>
+                    <span>Writing & Art</span>
+                </div>
+                <div class="interest-item"
+                    data-details="Team player. Passionate about the strategy, energy, and collaborative spirit of the beautiful game.">
+                    <i class="fas fa-futbol"></i>
+                    <span>Football</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I'm good at</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-globe"></i>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Django</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Databases & Cloud</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Google Cloud</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Design Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">Webflow</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Bolt.new</span>
+                        <span class="skill-tag">LLMs</span>
+                        <span class="skill-tag">MAS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-desktop"></i>
+                        <h3>Operating Systems</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Windows Server</span>
+                        <span class="skill-tag">macOS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My recent work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-icon">
+                        <i class="fas fa-chess-knight"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Chess AI</h3>
+                        <p class="project-description">
+                            An intelligent chess model built using Reinforcement Learning that can play
+                            competitive chess games and adapt its strategy over time.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Reinforcement Learning</span>
+                            <span>AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Vocal Chess</h3>
+                        <p class="project-description">
+                            A voice-controlled chess interface that allows users to play chess
+                            using voice commands for a hands-free gaming experience.
+                        </p>
+                        <div class="project-tags">
+                            <span>Voice Recognition</span>
+                            <span>Python</span>
+                            <span>NLP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-face-smile"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Deep Fake Detection</h3>
+                        <p class="project-description">
+                            A machine learning model that detects deep fake content using
+                            pattern recognition and advanced ML techniques.
+                        </p>
+                        <div class="project-tags">
+                            <span>Machine Learning</span>
+                            <span>Pattern Recognition</span>
+                            <span>Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Voice Controlled Library</h3>
+                        <p class="project-description">
+                            A voice-controlled system for accessing library books efficiently,
+                            eliminating the need to manually search through catalogs.
+                        </p>
+                        <div class="project-tags">
+                            <span>Voice Control</span>
+                            <span>NLP</span>
+                            <span>Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements section" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Milestones</span>
+                <h2 class="section-title">Achievements</h2>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Smart India Hackathon</h3>
+                    <p>Participated and worked on a Fake Data Perception project</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Leadership</h3>
+                    <p>Led two project teams, ensuring effective planning and execution</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Event Organizer</h3>
+                    <p>Organized a major college event, managing all logistics and coordination</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <h3>Stand-up Comedy</h3>
+                    <p>Secured 2nd place at the college annual day event</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">
+                        I'm currently looking for new opportunities. Whether you have a question
+                        or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:itzaaryan360@gmail.com">itzaaryan360@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span>Available upon request</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span>Hyderabad, Telangana, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/xlrrr8" target="_blank" class="contact-social">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="contact-social">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://in.pinterest.com/itztogi/_pins/" target="_blank" class="contact-social">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="https://www.instagram.com/iem.aaryan?igsh=OXl2ZDIwbDBmZWdh" target="_blank"
+                            class="contact-social">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.chess.com/member/aarya-49" target="_blank" class="contact-social">
+                            <i class="fas fa-chess"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="navbar-logo-morph footer-variant">
+                        <i class="fab fa-python"></i>
+                        <i class="fas fa-chess-knight"></i>
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <p>Building the future, one line of code at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aaryan Ningdhalli. All rights reserved.</p>
+                <p>Designed & Built by Aaryan Ningdhalli</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -21,15 +21,15 @@ window.addEventListener('load', () => {
     // Initialize looping logo icons
     initLoopingLogo();
 
-    // Increased to 6s to let the full Python -> Desktop -> Chess -> Aaryan sequence play out
+    // Reduced to 2.5s for a snappier entrance
     setTimeout(() => {
         preloader.classList.add('fade-out');
 
         // Start hero animations after preloader is gone
         setTimeout(() => {
             initHeroEntrance();
-        }, 400);
-    }, 6000);
+        }, 200);
+    }, 2500);
 });
 
 function initLoopingLogo() {
@@ -56,6 +56,49 @@ function initLoopingLogo() {
 
         cycle();
     });
+} const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+function playClickSound() {
+    if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+    }
+
+    const now = audioCtx.currentTime;
+
+    // Layer 1: The "click" of the key switch
+    const osc1 = audioCtx.createOscillator();
+    const gain1 = audioCtx.createGain();
+    osc1.type = 'triangle';
+    osc1.frequency.setValueAtTime(1800, now);
+    osc1.frequency.exponentialRampToValueAtTime(900, now + 0.01);
+    gain1.gain.setValueAtTime(0.02, now);
+    gain1.gain.exponentialRampToValueAtTime(0.0001, now + 0.01);
+    osc1.connect(gain1);
+    gain1.connect(audioCtx.destination);
+
+    // Layer 2: The "thud" of the key bottoming out
+    const osc2 = audioCtx.createOscillator();
+    const gain2 = audioCtx.createGain();
+    osc2.type = 'sine';
+    osc2.frequency.setValueAtTime(250, now);
+    osc2.frequency.exponentialRampToValueAtTime(100, now + 0.05);
+    gain2.gain.setValueAtTime(0.04, now);
+    gain2.gain.exponentialRampToValueAtTime(0.0001, now + 0.05);
+    osc2.connect(gain2);
+    gain2.connect(audioCtx.destination);
+
+    osc1.start(now);
+    osc1.stop(now + 0.01);
+    osc2.start(now);
+    osc2.stop(now + 0.05);
+}
+
+function initClickSounds() {
+    const clickables = document.querySelectorAll('.btn, .social-link, .nav-link, .mobile-link, .project-link, .interest-item, .contact-social, .logo, button');
+
+    clickables.forEach(el => {
+        el.addEventListener('mousedown', playClickSound);
+    });
 }
 
 function initMorphingIcon() {
@@ -64,6 +107,8 @@ function initMorphingIcon() {
 
     function next() {
         if (current < elements.length) {
+
+
             // Remove previous exit state
             if (current > 0) {
                 elements[current - 1].classList.remove('active');
@@ -74,14 +119,26 @@ function initMorphingIcon() {
             elements[current].classList.add('active');
 
             current++;
-            // Switch elements every 1.2s
-            setTimeout(next, 1200);
+            // Switch elements every 0.6s
+            setTimeout(next, 600);
         }
     }
 
     // Start sequence
     next();
+
+    // Initialize click sounds
+    initClickSounds();
 }
+
+// Resume AudioContext on first interaction
+['click', 'touchstart', 'mousedown', 'keydown'].forEach(event => {
+    document.addEventListener(event, () => {
+        if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+        }
+    }, { once: true });
+});
 
 function initHeroEntrance() {
     const heroElements = document.querySelectorAll('.hero-content > *, .hero-visual');
